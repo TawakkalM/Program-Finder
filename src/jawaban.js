@@ -4,3 +4,9 @@ import { ref } from "vue";
 export const jenjang = ref("");
 export const kelas = ref("");
 export const tujuan = ref("");
+
+export function resetJawaban() {
+  jenjang.value = "";
+  kelas.value = "";
+  tujuan.value = "";
+}
