@@ -30,7 +30,7 @@ function keCaraKerja() {
       eksternal
     />
 
-    <main class="flex-1 w-full max-w-[1240px] mx-auto px-5 py-5 md:py-8 flex flex-col gap-5 md:gap-8">
+    <main class="flex-1 w-full max-w-310 mx-auto px-5 py-5 md:py-8 flex flex-col gap-5 md:gap-8">
 
       <!-- HERO -->
       <section class="bg-section border border-line rounded-3xl p-5 md:p-10 grid gap-8 md:gap-10 md:grid-cols-[1fr_440px] md:items-center">
@@ -40,10 +40,10 @@ function keCaraKerja() {
             PROGRAM FINDER · BIMBEL NURUL FIKRI
           </span>
 
-          <h1 class="mt-5 text-[32px] leading-10 md:text-[46px] md:leading-[62px] font-extrabold text-navy">
+          <h1 class="mt-5 text-[32px] leading-10 md:text-[46px] md:leading-15.5 font-extrabold text-navy">
             Temukan Program Belajar yang Sesuai untukmu
           </h1>
-          <p class="mt-4 md:mt-5 text-base leading-[26px] md:text-lg md:leading-7">
+          <p class="mt-4 md:mt-5 text-base leading-6.5 md:text-lg md:leading-7">
             Jawab beberapa pertanyaan singkat dan temukan program bimbingan belajar
             Nurul Fikri yang relevan dengan jenjang serta tujuan belajarmu.
           </p>
@@ -73,7 +73,7 @@ function keCaraKerja() {
             <div
               v-for="item in previewJenjang"
               :key="item.nama"
-              class="h-16 md:h-[58px] rounded-xl flex justify-center items-start pt-4 text-[13px] md:justify-start md:items-center md:pt-0 md:px-4 md:text-lg font-bold text-navy"
+              class="h-16 md:h-14.5 rounded-xl flex justify-center items-start pt-4 text-[13px] md:justify-start md:items-center md:pt-0 md:px-4 md:text-lg font-bold text-navy"
               :class="item.aktif ? 'bg-section border-2 border-sky-action' : 'bg-white border border-line'"
             >
               {{ item.nama }}
@@ -86,7 +86,7 @@ function keCaraKerja() {
               Program yang sesuai untukmu
             </span>
             <p class="mt-2 text-lg leading-6 font-bold text-brand-link md:text-navy">Program 10–11 SMA/K</p>
-            <p class="hidden md:block mt-1 text-[13px] leading-[18px]">
+            <p class="hidden md:block mt-1 text-[13px] leading-4.5">
               Disertai alasan rekomendasi &amp; tautan resmi
             </p>
           </div>
@@ -95,8 +95,8 @@ function keCaraKerja() {
 
       <!-- CARA KERJA -->
       <section id="cara-kerja" class="bg-section border border-line rounded-3xl p-5 md:p-10">
-        <h2 class="text-2xl leading-8 md:text-[30px] md:leading-[38px] font-bold text-navy">Cara Kerja</h2>
-        <p class="mt-2 max-w-[540px]">Tiga langkah sederhana untuk menemukan program belajar yang paling relevan.</p>
+        <h2 class="text-2xl leading-8 md:text-[30px] md:leading-9.5 font-bold text-navy">Cara Kerja</h2>
+        <p class="mt-2 max-w-135">Tiga langkah sederhana untuk menemukan program belajar yang paling relevan.</p>
 
         <div class="mt-6 md:mt-8 grid md:grid-cols-3 gap-4 md:gap-6">
           <div
@@ -119,7 +119,7 @@ function keCaraKerja() {
       <section class="bg-section border border-line rounded-3xl p-5 md:p-10">
         <div class="md:flex md:items-end md:justify-between">
           <div>
-            <h2 class="text-2xl leading-8 md:text-[30px] md:leading-[38px] font-bold text-teal-deep">
+            <h2 class="text-2xl leading-8 md:text-[30px] md:leading-9.5 font-bold text-teal-deep">
               Program untuk Berbagai Jenjang
             </h2>
             <p class="mt-2">Kategori jenjang yang dapat dipilih dalam pencarian program.</p>
@@ -143,11 +143,11 @@ function keCaraKerja() {
         </div>
       </section>
 
-      <!-- FOOTER (khusus Landing, sesuai mockup) -->
+      <!-- FOOTER (khusus Landing) -->
       <footer class="mt-5 md:mt-8 bg-section border border-line rounded-3xl p-5 md:p-8 flex flex-col md:flex-row md:items-center md:justify-between gap-5">
         <div>
           <img src="/logo-nf.png" alt="Logo Nurul Fikri" class="h-8" />
-          <p class="mt-3 text-[13px] leading-[18px] max-w-[560px]">
+          <p class="mt-3 text-[13px] leading-4.5 max-w-140">
             Program Finder merupakan pengalaman pencarian program pendukung.
             Informasi lengkap dan pendaftaran tersedia melalui kanal resmi Nurul Fikri.
           </p>

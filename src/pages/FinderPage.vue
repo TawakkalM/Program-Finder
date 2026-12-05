@@ -106,7 +106,7 @@ function lihatRekomendasi() {
   <div class="min-h-screen flex flex-col">
     <Navbar link-teks="Beranda" link-href="#/" />
 
-    <main class="flex-1 w-full max-w-[800px] mx-auto px-5 py-6 md:py-12">
+    <main class="flex-1 w-full max-w-200 mx-auto px-5 py-6 md:py-12">
       <section class="bg-section border border-line rounded-3xl p-5 md:p-10">
 
         <!-- Progress -->
@@ -123,10 +123,10 @@ function lihatRekomendasi() {
 
         <!-- ================= LANGKAH 1 ================= -->
         <div v-if="langkah === 1">
-          <h1 class="mt-8 md:max-w-[600px] text-[30px] leading-[38px] md:text-[40px] md:leading-[48px] font-bold text-navy">
+          <h1 class="mt-8 md:max-w-150 text-[30px] leading-9.5 md:text-[40px] md:leading-12 font-bold text-navy">
             Kamu saat ini berada di jenjang pendidikan apa?
           </h1>
-          <p class="mt-2 text-base leading-[26px]">
+          <p class="mt-2 text-base leading-6.5">
             Pilih jenjang pendidikan dan kelasmu saat ini agar kami bisa menemukan program yang sesuai.
           </p>
 
@@ -158,7 +158,7 @@ function lihatRekomendasi() {
           <!-- Pilihan kelas, hanya muncul setelah jenjang dipilih -->
           <div v-if="kelasTersedia.length > 0" class="mt-8 pt-6 border-t border-line-sky">
             <p class="text-sm font-bold text-navy">Pilih kelas atau status saat ini</p>
-            <p class="mt-1 text-[13px] leading-[18px]">Pilihan kelas menyesuaikan jenjang yang kamu pilih.</p>
+            <p class="mt-1 text-[13px] leading-4.5">Pilihan kelas menyesuaikan jenjang yang kamu pilih.</p>
             <div class="mt-4 flex flex-wrap gap-3">
               <button
                 v-for="item in kelasTersedia"
@@ -179,7 +179,7 @@ function lihatRekomendasi() {
           <p v-if="pesanError" class="mt-6 text-sm font-semibold text-red-600">{{ pesanError }}</p>
 
           <div class="mt-8 md:mt-12 flex flex-col md:flex-row md:items-center md:justify-between gap-3">
-            <p class="hidden md:block text-[13px] leading-[18px]">Jawaban dapat diubah kapan saja.</p>
+            <p class="hidden md:block text-[13px] leading-4.5">Jawaban dapat diubah kapan saja.</p>
             <button
               type="button"
               @click="lanjutkan"
@@ -192,10 +192,10 @@ function lihatRekomendasi() {
 
         <!-- ================= LANGKAH 2 ================= -->
         <div v-else>
-          <h1 class="mt-8 md:max-w-[600px] text-[30px] leading-[38px] md:text-[40px] md:leading-[48px] font-bold text-navy">
+          <h1 class="mt-8 md:max-w-150 text-[30px] leading-9.5 md:text-[40px] md:leading-12 font-bold text-navy">
             Apa tujuan utama kamu mengikuti bimbingan belajar?
           </h1>
-          <p class="mt-2 text-base leading-[26px]">
+          <p class="mt-2 text-base leading-6.5">
             Pilih tujuan yang paling sesuai dengan kebutuhanmu saat ini.
           </p>
 

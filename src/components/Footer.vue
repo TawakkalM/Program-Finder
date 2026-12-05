@@ -1,7 +1,7 @@
 <template>
-  <footer class="w-full max-w-[1240px] mx-auto px-5 pt-8 pb-6">
+  <footer class="w-full max-w-310 mx-auto px-5 pt-8 pb-6">
     <div class="bg-section border border-line rounded-3xl px-5 py-5 md:px-6 flex flex-col md:flex-row md:items-center md:justify-between gap-3 md:gap-6">
-      <p class="text-[13px] leading-[18px]">
+      <p class="text-[13px] leading-4.5">
         Program Finder merupakan pengalaman pencarian program pendukung.
         Pendaftaran resmi dilakukan melalui PSB Online Nurul Fikri.
       </p>

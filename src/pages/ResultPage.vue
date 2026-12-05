@@ -36,17 +36,17 @@ function ulangiPencarian() {
     <!-- ============ HASIL REKOMENDASI ============ -->
     <main
       v-if="program"
-      class="flex-1 w-full max-w-[800px] mx-auto px-5 pt-5 md:pt-8 flex flex-col gap-5 md:gap-6"
+      class="flex-1 w-full max-w-200 mx-auto px-5 pt-5 md:pt-8 flex flex-col gap-5 md:gap-6"
     >
       <!-- Judul -->
       <section class="bg-section border border-line rounded-3xl p-5 md:p-8">
-        <p class="text-[13px] leading-[18px] text-navy">
+        <p class="text-[13px] leading-4.5 text-navy">
           <a href="#/">Beranda</a> / Hasil Rekomendasi
         </p>
-        <h1 class="mt-2 text-[30px] leading-[38px] md:text-[40px] md:leading-[48px] font-bold text-navy">
+        <h1 class="mt-2 text-[30px] leading-9.5 md:text-[40px] md:leading-12 font-bold text-navy">
           Program yang Relevan untukmu
         </h1>
-        <p class="mt-3 text-base leading-[26px]">
+        <p class="mt-3 text-base leading-6.5">
           Berikut program yang sesuai berdasarkan jenjang, kelas, dan tujuan belajar yang kamu pilih.
         </p>
       </section>
@@ -55,16 +55,16 @@ function ulangiPencarian() {
       <section class="bg-section border border-line rounded-3xl p-5 md:px-6 flex flex-col md:flex-row md:items-center gap-4 md:gap-6">
         <div class="grid grid-cols-2 md:flex md:gap-6">
           <div>
-            <p class="text-[13px] leading-[18px]">Jenjang</p>
+            <p class="text-[13px] leading-4.5">Jenjang</p>
             <p class="mt-1 text-sm leading-5 font-bold text-teal-deep">{{ jenjang }}</p>
           </div>
           <div class="md:pl-6 md:border-l md:border-line-sky">
-            <p class="text-[13px] leading-[18px]">{{ labelKelas }}</p>
+            <p class="text-[13px] leading-4.5">{{ labelKelas }}</p>
             <p class="mt-1 text-sm leading-5 font-bold text-teal-deep">{{ kelasTampil }}</p>
           </div>
         </div>
         <div class="pt-4 border-t border-line-sky md:pt-0 md:border-t-0 md:pl-6 md:border-l md:flex-1">
-          <p class="text-[13px] leading-[18px]">Tujuan</p>
+          <p class="text-[13px] leading-4.5">Tujuan</p>
           <p class="mt-1 text-sm leading-5 font-bold text-teal-deep">{{ tujuan }}</p>
         </div>
         <a
@@ -82,10 +82,10 @@ function ulangiPencarian() {
           REKOMENDASI PROGRAM
         </span>
 
-        <h2 class="mt-5 text-2xl leading-8 md:text-[30px] md:leading-[38px] font-bold text-navy">
+        <h2 class="mt-5 text-2xl leading-8 md:text-[30px] md:leading-9.5font-bold text-navy">
           Program <span class="text-sky-action">{{ program.nama }}</span>
         </h2>
-        <p class="mt-3 text-base leading-[26px] text-navy">{{ program.ringkasan }}</p>
+        <p class="mt-3 text-base leading-6.5 text-navy">{{ program.ringkasan }}</p>
 
         <div class="mt-6 md:mt-8 bg-white rounded-[20px] p-5 md:p-6">
           <h3 class="text-lg leading-6 font-bold text-teal-deep">Mengapa program ini direkomendasikan?</h3>
@@ -108,7 +108,7 @@ function ulangiPencarian() {
         </div>
 
         <div class="mt-6 pt-6 border-t border-line">
-          <div class="flex flex-col md:flex-row gap-[10px] md:gap-4">
+          <div class="flex flex-col md:flex-row gap-2.5 md:gap-4">
             <a
               :href="program.url"
               target="_blank"
@@ -129,11 +129,11 @@ function ulangiPencarian() {
           <button
             type="button"
             @click="ulangiPencarian"
-            class="mt-[10px] md:mt-4 h-12 px-6 w-full md:w-auto rounded-xl bg-sky-action text-white text-[15px] font-bold"
+            class="mt-2.5 md:mt-4 h-12 px-6 w-full md:w-auto rounded-xl bg-sky-action text-white text-[15px] font-bold"
           >
             Ulangi Pencarian
           </button>
-          <p class="mt-3 text-[13px] leading-[18px] text-center md:text-left">
+          <p class="mt-3 text-[13px] leading-4.5 text-center md:text-left">
             Rekomendasi ini adalah panduan awal berdasarkan pilihanmu, bukan konsultasi akademik formal.
           </p>
         </div>
@@ -142,9 +142,9 @@ function ulangiPencarian() {
 
     <!-- ============ EMPTY STATE ============ -->
     <main v-else class="flex-1 flex items-center justify-center px-5 py-8">
-      <section class="w-full max-w-[640px] bg-section border border-line rounded-3xl p-5 md:p-10">
-        <h1 class="text-[30px] leading-[38px] font-bold text-navy">Program yang sesuai belum ditemukan</h1>
-        <p class="mt-2 text-base leading-[26px]">
+      <section class="w-full max-w-160 bg-section border border-line rounded-3xl p-5 md:p-10">
+        <h1 class="text-[30px] leading-9.5 font-bold text-navy">Program yang sesuai belum ditemukan</h1>
+        <p class="mt-2 text-base leading-6.5">
           Program yang sesuai belum dapat ditemukan berdasarkan pilihanmu. Periksa kembali jenjang dan kelas,
           atau hubungi Nurul Fikri untuk memperoleh informasi lebih lanjut.
         </p>
