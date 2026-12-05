@@ -82,7 +82,7 @@ function ulangiPencarian() {
           REKOMENDASI PROGRAM
         </span>
 
-        <h2 class="mt-5 text-2xl leading-8 md:text-[30px] md:leading-9.5font-bold text-navy">
+        <h2 class="mt-5 text-2xl leading-8 md:text-[30px] md:leading-9.5 font-bold text-navy">
           Program <span class="text-sky-action">{{ program.nama }}</span>
         </h2>
         <p class="mt-3 text-base leading-6.5 text-navy">{{ program.ringkasan }}</p>
