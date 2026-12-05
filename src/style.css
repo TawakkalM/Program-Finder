@@ -1,1 +1,30 @@
 @import "tailwindcss";
+
+@theme {
+  /* Font */
+  --font-sans: "Rubik", ui-sans-serif, system-ui, sans-serif;
+
+  /* Warna aksi dan tautan */
+  --color-sky-action: #02a9f7;
+  --color-brand-link: #133699;
+
+  /* Warna teks */
+  --color-navy: #172033;
+  --color-teal-deep: #06384b;
+  --color-muted: #667085;
+
+  /* Permukaan dan latar */
+  --color-page-bg: #e5f4ff;
+  --color-section: #ddf2ff;
+  --color-surface-tint: #f2faff;
+  --color-surface-muted: #f9fbfc;
+
+  /* Garis batas */
+  --color-line: #e5eaf1;
+  --color-line-sky: #c4ecff;
+}
+
+body {
+  background-color: var(--color-page-bg);
+  color: var(--color-teal-deep);
+}
